@@ -6,18 +6,25 @@ Alvaro Lisandro Chochos Astudillo
 
 ## Descripción
 
-# Programación Tradicional: utiliza variables y funciones para manejar la información. Es adecuada para programas pequeños, pero puede resultar más difícil de mantener cuando el proyecto crece.
+Programación Tradicional: utiliza variables y funciones para manejar la información. Es adecuada para programas pequeños, pero puede resultar más difícil de mantener cuando el proyecto crece.
 
-# Programación Orientada a Objetos: organiza la información mediante clases y objetos, lo que permite una mejor reutilización del código, mayor orden y facilita el mantenimiento en programas más complejos.
+Programación Orientada a Objetos: organiza la información mediante clases y objetos, lo que permite una mejor reutilización del código, mayor orden y facilita el mantenimiento en programas más complejos.
 
 ## Estructura del proyecto 
 
 tarea-semana3-programacion
+
 ├── programacion_tradicional/
+
 │   └── tradicional.py
+
+
 ├── programacion_poo/
+
 │   ├── main.py
+
 │   └── mascota.py
+
 └── README.md
 
 ## Reflexión
