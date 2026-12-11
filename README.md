@@ -13,10 +13,10 @@ Programación Orientada a Objetos: organiza la información mediante clases y ob
 ## Estructura del proyecto 
 
 tarea-semana3-programacion
-│
+
 ├── programacion_tradicional
-│   └── tradicional.py
-│
+  └── tradicional.py
+
 └── programacion_poo
     ├── mascota.py
     └── main.py
