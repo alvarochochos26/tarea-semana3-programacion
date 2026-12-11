@@ -14,9 +14,7 @@ Programación Orientada a Objetos: organiza la información mediante clases y ob
 
 tarea-semana3-programacion
 
-├
-
-programacion_tradicional/
+├── programacion_tradicional/
 
 └── tradicional.py
 
