@@ -15,9 +15,11 @@ Programación Orientada a Objetos: organiza la información mediante clases y ob
 tarea-semana3-programacion
 
 programacion_tradicional/
+
 └── tradicional.py
 
 programacion_poo/
+
 ├── mascota.py
 └── main.py
 
